@@ -1,0 +1,4 @@
+``` 
+Django>=3.0,<4.0
+```  
+Django for the backend; all JS functionality is handled in templates/static files.
