@@ -1,6 +1,6 @@
 # Mail – Single Page Email Client
 
-Mail is a **single-page web email client** built with **Django, Python, JavaScript, HTML, and CSS** as part of **:contentReference[oaicite:0]{index=0}**. It allows users to register, log in, compose, send, view, archive, and reply to emails — all stored within the app’s database (no real email servers are used).
+Mail is a **single-page web email client** built with **Django, Python, JavaScript, HTML, and CSS**. It allows users to register, log in, compose, send, view, archive, and reply to emails — all stored within the app’s database (no real email servers are used).
 
 Once signed in, users can:  
 - **View their Inbox, Sent, and Archived mailboxes**, with emails displayed in reverse chronological order.  
